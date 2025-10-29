@@ -4,7 +4,7 @@ import shutil
 def main():
     # Define categories and their extensions
     categories = {
-        'Images': ['.jpg', '.jpeg', '.png', '.gif', '.bmp'],
+        'Images': ['.jpg', '.jpeg', '.png', '.gif', '.bmp', '.jfif'],
         'Documents': ['.pdf', '.docx', '.txt', '.doc'],
         'Videos': ['.mp4', '.avi', '.mkv', '.mov'],
         'Audio': ['.mp3', '.wav', '.flac', '.m4a'],
